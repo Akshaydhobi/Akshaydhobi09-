@@ -26,15 +26,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,php" />
 </p>
 
----
-
-## 🏆 Badges
-<p>
-  <img src="https://img.shields.io/badge/HTML-Expert-grey?style=for-the-badge&logo=html5" />
-  <img src="https://img.shields.io/badge/CSS-Advanced-grey?style=for-the-badge&logo=css3" />
-  <img src="https://img.shields.io/badge/JavaScript-Intermediate-grey?style=for-the-badge&logo=javascript" />
-  <img src="https://img.shields.io/badge/PHP-Beginner-grey?style=for-the-badge&logo=php" />
-</p>
 
 ---
 
