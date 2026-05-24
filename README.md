@@ -10,15 +10,14 @@
 
 <!-- Dark Theme Container -->
 <div style="background-color:black; color:gray; padding:20px; border-radius:10px;">
+<p>
+# 💻 Akshay Lalabhai Dhobi<br>
 
-# 💻 Akshay Lalabhai Dhobi
-
-## 🎓 About Me
-- 📚 Studying TYBCA at **Sardar Patel University**
-- 🏫 College: **DNICA, Anand**
-- 💡 Passionate about Web Development
-- 🚀 Learning Full Stack Development
-
+## 🎓 About Me 
+- 📚 Studying TYBCA at **Sardar Patel University** <br>
+- 🏫 College: **DNICA, Anand** <br>
+- 💡 Passionate about Web Development<br>
+- 🚀 Learning Full Stack Development<br>
 ---
 
 ## 🛠️ Skills
